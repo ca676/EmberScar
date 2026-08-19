@@ -1,0 +1,25 @@
+# Build output
+build/
+out/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# Runtime files
+settings.dat
+settings.dat.tmp
+
+# Editors / tooling
+.vs/
+.vscode/
+.idea/
+.cache/
+compile_commands.json
+.DS_Store
+
+# The sprite atlas is not redistributed with the source; see assets/README.md
+assets/spritesheet.h
+background_ambient_lossless.hpp

@@ -1,0 +1,8 @@
+# Matches the formatting the code base already uses (LLVM style, 80 columns).
+# Run `clang-format -i $(git ls-files '*.cpp' '*.h')` before sending a patch.
+BasedOnStyle: LLVM
+Standard: c++17
+ColumnLimit: 80
+DerivePointerAlignment: false
+PointerAlignment: Right
+IncludeBlocks: Preserve
