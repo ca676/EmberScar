@@ -132,6 +132,3 @@ logic and the balance/content tables in `src/game/item_db.cpp` and
 `src/game/map_def.cpp` (weapon stats, map layouts, spawn rates — all plain,
 readable data). Combined with an original art/audio set of their own, anyone
 is free to build and distribute a full derivative game from this repository.
-If that is not the intended effect, keep the balance data out of the public
-tree the same way the art and audio are kept out (see `THIRD_PARTY_NOTICES.md`
-and `RELEASING.md` for the pattern), or license the repository differently.
