@@ -50,5 +50,3 @@ procedurally at runtime in `src/audio/audio.cpp`, so they carry no
 third-party or asset-distribution concerns at all.
 
 ---
-
-## What building from the public source gets you
