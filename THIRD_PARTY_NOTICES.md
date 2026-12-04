@@ -44,9 +44,4 @@ compiled into official builds, deliberately excluded from the public source.
 `src/audio/audio.cpp` includes it conditionally with `__has_include`, so the
 project builds and runs fine without it — building from the public repo just
 produces a version with no ambient music track.
-
-All **sound effects** (as opposed to the ambient track) are synthesised
-procedurally at runtime in `src/audio/audio.cpp`, so they carry no
-third-party or asset-distribution concerns at all.
-
 ---
