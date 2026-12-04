@@ -37,7 +37,7 @@ system at runtime**:
 - macOS — `PingFang.ttc`, `Hiragino Sans GB.ttc`
 - Linux — Noto Sans CJK, WenQuanYi Micro Hei
 
-## 4. `background_ambient_lossless.hpp` — original work, kept private by design 🔒
+## 4. `background_ambient_lossless.hpp` —  original work, kept private 
 
 Same situation as the sprite atlas: an original ambient track, embedded and
 compiled into official builds, deliberately excluded from the public source.
